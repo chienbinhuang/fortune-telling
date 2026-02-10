@@ -1,0 +1,5 @@
+{
+  "name": "靈籤求緣 - Fortune Telling",
+  "description": "A traditional Chinese fortune telling application powered by Gemini. Users input their birth details to receive a spiritual poem and guidance.",
+  "requestFramePermissions": []
+}
